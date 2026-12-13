@@ -1,5 +1,7 @@
 # before-after-slider
 
+**[▶ Live demo](https://gugliermoelx.github.io/before-after-slider/)**
+
 A tiny, private **before/after photo comparison** tool that runs entirely in
 your browser. Made for photographers who want to show off Lightroom presets
 (or any edit) on Instagram: drop in the original and the edited version,
